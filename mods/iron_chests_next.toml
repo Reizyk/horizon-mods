@@ -19,6 +19,7 @@ owners = ["Reizyk"]
 license = "MIT"
 source = "https://github.com/Reizyk/iron-chests-next"
 icon = "icons/iron_chests_next.png"
+categories = ["storage", "utility"]
 
 [[versions]]
 version = "1.0.0"
