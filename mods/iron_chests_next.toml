@@ -10,12 +10,15 @@ Larger tiered single chests and in-place upgrade items for Minecraft Horizon.
 - **Localized**: English and Russian translations included.
 - **Sandboxed WebAssembly**: no native build required.
 
+Based on the idea of [Iron Chests](https://github.com/progwml6/ironchest) by cpw and ProgWML6.
+
 All art and code are original, written from scratch for Horizon under the MIT License.
 """
 authors = ["Reizyk"]
 owners = ["Reizyk"]
 license = "MIT"
 source = "https://github.com/Reizyk/iron-chests-next"
+icon = "icons/iron_chests_next.png"
 
 [[versions]]
 version = "1.0.0"
