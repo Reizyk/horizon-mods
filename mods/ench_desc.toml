@@ -29,6 +29,30 @@ categories = ["utility"]
 tags = ["tooltip", "enchanting", "books", "translations", "port"]
 
 [[versions]]
+version = "1.0.8"
+published = "2026-12-28"
+game = "26.4.1"
+file = "enchantment_descriptions.hmod"
+sha256 = "cc9914224c985c5072248c37aa990cc21bbdafe0ec5c8e84facfeb12863db29b"
+changelog = "Rebuilt for Horizon Nightly 2026-12-28 (`0ee5716`). No behaviour, setting or translation change since 1.0.7."
+
+[[versions]]
+version = "1.0.7"
+published = "2026-12-28"
+game = "26.4.1"
+file = "enchantment_descriptions.hmod"
+sha256 = "646ecbe4a103f24cdd9677ca6e50e7e12c17f69b0867732f78158382776cefe9"
+changelog = "Rebuilt for Horizon Nightly 2026-12-27 (`32847fd`). No behaviour, config or translation change since 1.0.6."
+
+[[versions]]
+version = "1.0.6"
+published = "2026-12-27"
+game = "26.4.1"
+file = "enchantment_descriptions.hmod"
+sha256 = "0f30bb438ff2beb5e07a1cf75442d7c7bd7ef04f13a1b9a558a19658afbf1986"
+changelog = "Rebuilt for Horizon Nightly 2026-12-27 (`050b304`). No behaviour, config or translation change since 1.0.5."
+
+[[versions]]
 version = "1.0.5"
 published = "2026-12-24"
 game = "26.4.1"

@@ -36,6 +36,30 @@ categories = ["food", "utility"]
 tags = ["hud", "food", "saturation", "exhaustion", "hunger", "tooltip", "port"]
 
 [[versions]]
+version = "2.0.4"
+published = "2026-12-28"
+game = "26.4.1"
+file = "appleskin_plus.hmod"
+sha256 = "e97c480583681d9f9b0269be6ac7242bd1704801f4513be00e50dbc65f5de918"
+changelog = "Rebuilt for Horizon Nightly 2026-12-28 (`0ee5716`). No behaviour, setting or translation change since 2.0.3."
+
+[[versions]]
+version = "2.0.3"
+published = "2026-12-28"
+game = "26.4.1"
+file = "appleskin_plus.hmod"
+sha256 = "e0d65f1d8dfc8ec388ad8e0732d67691636b7438046b2978a6b6516c175650d5"
+changelog = "Rebuilt for Horizon Nightly 2026-12-27 (`32847fd`). No behaviour, setting or translation change since 2.0.2."
+
+[[versions]]
+version = "2.0.2"
+published = "2026-12-27"
+game = "26.4.1"
+file = "appleskin_plus.hmod"
+sha256 = "d0f495823731adf75676096436d148aa1d2d219d5085f880e89c6e5442d41629"
+changelog = "Rebuilt for Horizon Nightly 2026-12-27 (`050b304`). No behaviour, setting or translation change since 2.0.1."
+
+[[versions]]
 version = "2.0.1"
 published = "2026-12-24"
 game = "26.4.1"
