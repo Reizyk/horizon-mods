@@ -25,14 +25,22 @@ description = """
 ## Credits
 Based on [Emotecraft](https://github.com/KosmX/emotes) by KosmX, maintained by dima_dencep and ZigyTheBird. Rustmotes is a separate project, not made by the Emotecraft team. License: GPL-3.0."""
 authors = ["kwent"]
-owners = ["kwent-theking"]
-owner_ids = [273445429]
+owners = ["kwent1"]
+owner_ids = [182509593]
 license = "GPL-3.0"
-source = "https://github.com/kwent-theking/rustmotes"
+source = "https://github.com/kwent1/rustmotes"
 icon = "icons/rustmotes.png"
 categories = ["social"]
 tags = ["emotes", "emotecraft", "dance", "animation", "multiplayer", "client-side"]
 screenshots = ["screenshots/rustmotes/1.png", "screenshots/rustmotes/2.png"]
+
+[[versions]]
+version = "0.1.3"
+published = "2026-12-30"
+game = "26.4.1"
+file = "rustmotes-0.1.3.hmod"
+sha256 = "acdc200dc9d55e32c3adccec9d753f7f37ff5d05ad6d9edeaa28f37328dbddd5"
+changelog = "Built for the nightly of December 30. The file is also smaller."
 
 [[versions]]
 version = "0.1.2"
